@@ -55,4 +55,5 @@ Buka folder project di Claude Code, lalu ketik:
 
 ## Izin
 
-Baca `NOTICE.md` sebelum membagikan atau memonetisasi hasilnya.
+[MIT](LICENSE): boleh dipakai, diubah, dan dibagikan, asal teks lisensinya ikut. Kode dari project lain, avatar Roblox, dan suara punya
+ketentuan sendiri; baca [NOTICE.md](NOTICE.md) sebelum membagikan atau memonetisasi hasilnya.

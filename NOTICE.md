@@ -12,7 +12,9 @@
 **Roblox-Animation-3D** oleh Sukses Bareng Vincent (https://github.com/SuksesBarengVincent/Roblox-Animation-3D). Dari sini: `knight_dragon.py`,
 `kd_sound.py`, `dragon.py`, sebagian besar `armor.py`, dan lokasi `castle`, `ocean`, `alien_planet`.
 
-Dua-duanya berlisensi MIT. Teks lisensinya ada di bawah dan harus ikut kalau paket ini dibagikan lagi.
+Bagian lain di repo ini berlisensi MIT, lihat `LICENSE`.
+
+Dua project di atas juga berlisensi MIT. Teks lisensinya ada di bawah dan harus ikut kalau paket ini dibagikan lagi.
 
 **Karakter dan cerita contoh** (Ucup dan 9 episode) adalah referensi gaya. Bikin karakter dan cerita sendiri untuk videomu.
 
