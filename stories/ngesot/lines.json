@@ -1,0 +1,21 @@
+{
+ "mix": 2, "bpm": 132, "max_pause": 0.2, "room": 0.16, "gain": {"s1": 1.25, "s5": 1.3},
+ "viral_ganti": {"slip": "band:peleset"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "color": "#ffd93b"},
+  "s": {"who": "Suster Ngesot", "eleven": "Frou", "color": "#5ff0dc"},
+  "m": {"who": "Mesin absen", "eleven": "Alya", "color": "#ff8a9a"}
+ },
+ "lines": {
+  "s1": "Bang! | Gue kejepit!",
+  "u1": "Sama, Sus! | Hari kejepit!",
+  "s2": "Kejepit LIFT, Bang!",
+  "u2": "Suster... | ngesot?!",
+  "s3": "Tiga puluh taun, Bang. | Lift-nya nggak | pernah nungguin.",
+  "s4": "Semua libur. | Gue belum | pernah pulang.",
+  "u3": "Nih. | Kursi gue | ada rodanya.",
+  "s5": "Wuuuuu!",
+  "m1": "Anda terlambat... | tiga puluh tahun.",
+  "s6": "Potong gaji, ya?"
+ }
+}

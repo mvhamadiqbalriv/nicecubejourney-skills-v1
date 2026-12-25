@@ -1,0 +1,9 @@
+{
+ "bounce/core/anim.py": "0597fee870019578e4303aa3d9d4e372e271039029b059bcf787966e1da449ef",
+ "bounce/core/propinfo.py": "3040795b3465c034b676ca8988e436ef7d7aa526073cf26f4b12053d90bf1a94",
+ "bounce/render/blender_render.py": "77a85c97b1ec1a3e00bd2c32dd770f15a306d145fb52e7a5246df171e053a33f",
+ "bounce/render/creatures.py": "cd52a129ce45617f189298dd5e28a35dffec0c72767d6f74603b108d8f3bd025",
+ "bounce/render/proplib.py": "719f364952e76e6d88ceae2f94f2bc3e1ae7d2daa1b56686f3f55b61208d9d7f",
+ "bounce/render/sets.py": "487575bd32384d97447e6d92ad01eb362689dd945875c8ae8ed6c8ddf334e261",
+ "bounce/run.py": "7eb7c1146a6283a00acac8b287c3c3cf930fcd93b82c086578fcf942548fe734"
+}

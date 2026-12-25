@@ -1,0 +1,26 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"buzzer": "band:buzzer"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "j": {"who": "Jin", "eleven": "Agus - Gruff and Scheming", "pitch": 1.0, "color": "#d79bff"},
+  "h": {"who": "HP", "eleven": "Zivana", "pitch": 1.0, "color": "#6ff0c8"}
+ },
+ "lines": {
+  "j1": "Gue kabulin | tiga permintaan!",
+  "u1": "Bentar, Bang. | Gue nanya AI dulu.",
+  "j2": "AI? | Jin dari mana tuh?",
+  "h1": "Halo, Kak Ucup! | Mau nanya apa?",
+  "u2": "Enaknya | minta apa, ya?",
+  "h2": "Minta nasi goreng, Kak!",
+  "j3": "Nasi goreng?! | Gue bisa | ngasih istana!",
+  "u3": "Listriknya mahal, Bang.",
+  "j4": "Nih... | pakai telor.",
+  "j5": "Seribu taun di teko. | Nggak ada yang | ngajak ngobrol.",
+  "u4": "Yaudah, | curhat aja. Nih.",
+  "h3": "Aku dengerin, Kak Jin.",
+  "j6": "Dia... | manggil gue Kakak!",
+  "u5": "Bang, | permintaan kedua gue...",
+  "j7": "Bentar. | Gue lagi curhat."
+ }
+}

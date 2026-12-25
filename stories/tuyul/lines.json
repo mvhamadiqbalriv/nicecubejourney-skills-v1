@@ -1,0 +1,21 @@
+{
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "t": {"who": "Tuyul", "eleven": "Alqis - Excited, Friendly and Lively", "pitch": 1.2, "color": "#6ff2b0"}
+ },
+ "speed": {"u3": 1.12},
+ "lines": {
+  "t1": "Hehehe... | kaya gue malam ini!",
+  "t2": "Lah... | kosong?",
+  "t3": "Kancing baju?!",
+  "u1": "Waaa! | Tuyul!",
+  "t4": "Waaa! | Anak kos!",
+  "u2": "Lu mau nyolong | duit gue, ya?",
+  "t5": "Duit yang mana, Bang?",
+  "u3": "Tanggal tua, Dek... | udah tiga hari | gue makan mi, | kuahnya doang.",
+  "t6": "Nih, Bang. | Buat beli telor.",
+  "u4": "Serius, nih?!",
+  "u5": "Besok dateng lagi, ya!",
+  "t7": "Rugi bandar gue..."
+ }
+}

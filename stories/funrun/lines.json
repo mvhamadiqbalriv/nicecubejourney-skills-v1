@@ -1,0 +1,24 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"record-scratch": "band:goresan"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "g": {"who": "Genderuwo", "eleven": "TEDUH - Deep, Warm and Healing", "pitch": 1.0, "color": "#ff9d5c"}
+ },
+ "lines": {
+  "u1": "Lima kilo... | baru lima meter!",
+  "g1": "Bang! | Berhenti, Bang!",
+  "u2": "Waaa! | Genderuwo!",
+  "g2": "Bang! | Tungguin!",
+  "u3": "Ogaaah!",
+  "u4": "Hah? | Gue... juara?",
+  "g3": "Bang... | tali sepatu lu | lepas.",
+  "u5": "Lu ngejar gue... | cuma mau | bilang itu?",
+  "g4": "Kasihan. | Nanti jatoh.",
+  "g5": "Tiap taun | gue ikut. | Pesertanya | kabur semua.",
+  "u6": "Nih. | Medalinya buat lu.",
+  "g6": "Serius, Bang?!",
+  "u7": "Minggu depan | lari lagi, yuk!",
+  "g7": "Kan. | Udah gue bilang."
+ }
+}

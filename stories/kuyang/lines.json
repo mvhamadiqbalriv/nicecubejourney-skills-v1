@@ -1,0 +1,22 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"drumroll": "band:drumroll"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "q": {"who": "Kuyang", "eleven": "Andien - Bright Indonesian Social Media", "pitch": 1.0, "color": "#ff6fae"}
+ },
+ "lines": {
+  "u1": "Mbak... | badannya mana?!",
+  "q1": "Di rumah. | Lagi rebahan.",
+  "u2": "Terus ke sini ngapain?",
+  "q2": "Resolusi | dua ribu dua tujuh. | Mau sehat!",
+  "q3": "Tuh! | Turun lima puluh kilo!",
+  "u3": "Itu ketinggalan, Mbak.",
+  "q4": "Gue rajin. | Badan gue yang males.",
+  "q5": "Tiap taun gini terus.",
+  "u4": "Ajak joget aja. | Olahraga juga, kan.",
+  "u5": "Mbak... kebalik.",
+  "q6": "Daftar, Mas. | Berdua.",
+  "u6": "Lah... | badannya gratis?!"
+ }
+}

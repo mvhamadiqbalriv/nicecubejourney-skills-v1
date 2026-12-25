@@ -1,0 +1,25 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"jangkrik_pendek": "band:jangkrik"},
+ "speed": {"p5": 1.12, "p1": 1.05},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "p": {"who": "Pocong", "eleven": "Kallabadi - Calm & Natural", "pitch": 1.0, "color": "#7fd4ff"}
+ },
+ "lines": {
+  "u1": "Wih, | kembang api jumbo!",
+  "p1": "Bang... | itu kepala gue.",
+  "u2": "Lah, petasan | bisa ngomong?!",
+  "p2": "Gue bukan petasan. | Gue pocong.",
+  "u3": "Oh, kirain... | POCONG?!",
+  "p3": "Santai, Bang. | Cuma mau | tahun baruan.",
+  "u4": "Resolusi lu apa?",
+  "p4": "Garuk hidung. | Udah dua ratus | tahun gatel.",
+  "u5": "Yaelah... | sini, gue garukin.",
+  "p5": "Bang... | sumbunya | masih nyala.",
+  "p6": "Waaaaa!",
+  "u6": "Selamat | tahun baru!",
+  "p7": "Bang! | Tangan gue bebas!",
+  "p8": "Sekarang... | punggung gue | yang gatel."
+ }
+}

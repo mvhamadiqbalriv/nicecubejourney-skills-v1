@@ -1,0 +1,26 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"dundun": "band:dundun"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "b": {"who": "Babi Ngepet", "eleven": "Genesius - Relaxed, Natural", "pitch": 1.0, "color": "#ff9fb0"},
+  "r": {"who": "Pak RT", "eleven": "Genesius - Relaxed, Natural", "pitch": 1.0, "color": "#ff9fb0"}
+ },
+ "lines": {
+  "u1": "Woi! | Maling, ya?!",
+  "b1": "Ngok. | Eh... permisi, Bang.",
+  "u2": "Babi... | pakai sarung?!",
+  "b2": "Numpang tanya. | Ini RT berapa, ya?",
+  "u3": "RT lima.",
+  "b3": "Yah... | ke sini lagi.",
+  "b4": "Nih, rekap gue | taun ini.",
+  "b5": "Keliling tiap malam. | Nyasar tiap malam.",
+  "b6": "Dapetnya... | sendal sebelah.",
+  "u4": "Lah, | itu sendal gue!",
+  "b7": "Maaf, Bang. | Gue buta arah.",
+  "u5": "Yaudah, | gue anterin pulang.",
+  "u6": "Pak RT?!",
+  "r1": "Ucup... | iuran ronda | udah bayar?",
+  "u7": "Ngok."
+ }
+}

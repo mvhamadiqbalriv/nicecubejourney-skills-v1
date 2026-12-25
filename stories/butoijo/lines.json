@@ -1,0 +1,26 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "viral_ganti": {"ayam": "band:teriak"},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "b": {"who": "Buto Ijo", "eleven": "Jatmiko_NJawani", "pitch": 1.0, "color": "#7dff6a"},
+  "k": {"who": "Kasir", "eleven": "Lia - Sweet, Friendly and Expressive", "pitch": 1.0, "color": "#ffb74d"}
+ },
+ "lines": {
+  "u1": "Buset... | antri, Bang!",
+  "b1": "Iya. | Ini juga antri.",
+  "k1": "Salt bread, | tinggal satu!",
+  "b2": "Itu... | garam?",
+  "u2": "Segede gini | takut garam?!",
+  "b3": "Dulu gue | dilempar garam. | Jadi laut.",
+  "b4": "Gue nggak bisa | renang, Bang.",
+  "u3": "Terus ngapain antri?",
+  "b5": "Lagi viral. | Takut ketinggalan.",
+  "u4": "Nih, garemnya | udah gue buang.",
+  "b6": "Enak! | Kayak... | roti biasa.",
+  "k2": "Minumnya | es timun, Kak?",
+  "b7": "Bang... | itu orangnya.",
+  "k3": "Mau tambah garam?",
+  "u5": "Dibungkus aja, Mbak."
+ }
+}

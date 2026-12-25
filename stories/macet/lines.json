@@ -1,0 +1,24 @@
+{
+ "pace": 1.06, "bpm": 122, "max_pause": 0.3,
+ "speed": {"u5": 1.12},
+ "gain": {"u2": 1.2},
+ "voices": {
+  "u": {"who": "Ucup", "eleven": "Tom", "pitch": 1.0, "color": "#ffd93b"},
+  "k": {"who": "Kunti", "eleven": "Ara", "pitch": 1.0, "color": "#ff8fd0"}
+ },
+ "lines": {
+  "u1": "Enam jam... | maju semeter doang!",
+  "k1": "Hihihihi...",
+  "u2": "Waaa! | Kunti!",
+  "k2": "Bang... | nebeng, dong.",
+  "u3": "Lah, lu kan | bisa terbang?",
+  "k3": "Di atas juga | macet, Bang.",
+  "u4": "Buset... | setan juga liburan?",
+  "k4": "Cuti bersama.",
+  "k5": "Loh, loh... | badan gue | gerak sendiri!",
+  "u5": "Itu mah | motorik Sidoarjo!",
+  "k6": "Bang, jalannya | udah kosong!",
+  "u6": "Bensin gue... | abis.",
+  "k7": "Tau gitu, | macet di atas aja."
+ }
+}
